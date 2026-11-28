@@ -53,7 +53,7 @@ const previewProjects = allProjects.slice(0, 3);
           {recentPosts.map((post, i) => (
             <li>
               <a href={`/blog/${post.id}`} class="group flex items-baseline gap-3">
-                <span class="font-mono text-[0.7rem] text-ink-soft/70 shrink-0">{String(i + 1).padStart(3, "0")}</span>
+                <span class="font-mono text-[0.7rem] text-ink-soft shrink-0">{String(i + 1).padStart(3, "0")}</span>
                 <span class="text-sm leading-snug text-ink group-hover:text-pen transition-colors">
                   {post.data.title}
                 </span>
@@ -99,7 +99,7 @@ const previewProjects = allProjects.slice(0, 3);
       <div>
         <p class="font-mono text-xs uppercase tracking-[0.14em] text-ink-soft mb-2">About</p>
         <h2 class="font-display font-semibold text-xl text-ink max-w-md">
-          Career history, the roles I've held, and how I ended up leading PLM programs.
+          A decade of delivering enterprise programs, the roles I've held, and where I'm taking it next: AI product management.
         </h2>
       </div>
       <a

@@ -17,14 +17,23 @@ const about = aboutEntry?.data;
 const siteTitle = about?.name ?? "Sudharsan Balaji";
 const pageTitle = title === siteTitle ? title : `${title} · ${siteTitle}`;
 
-// Falls back to Astro.url.origin (the actual request origin) whenever
-// Astro.site isn't set — it's still the https://example.com placeholder
-// (see astro.config.mjs) until this site has a real domain, so absolute
-// URLs built from it would be wrong until then; the origin fallback keeps
-// these at least self-consistent with wherever the page is actually
-// being served in the meantime.
+// Absolute URLs are built from `site` in astro.config.mjs
+// (https://sudharsanbalaji.com). The Astro.url.origin fallback only matters
+// if `site` is ever removed, keeping URLs consistent with wherever the page
+// is being served.
+const siteBase = Astro.site ?? Astro.url.origin;
 const ogImagePath = "/og-image.png";
-const ogImageUrl = new URL(ogImagePath, Astro.site ?? Astro.url.origin).toString();
+const ogImageUrl = new URL(ogImagePath, siteBase).toString();
+const canonicalUrl = new URL(Astro.url.pathname, siteBase).toString();
+
+// Search results show roughly the first 155–160 characters of a description.
+// Card summaries are often longer than that and stay untouched on the page;
+// only the meta/OG copy is cut, at a word boundary, so it doesn't end mid-word.
+const META_MAX = 158;
+const metaDescription =
+  description.length <= META_MAX
+    ? description
+    : description.slice(0, META_MAX - 1).replace(/[\s,;:—–-]+\S*$/, "") + "…";
 
 // Person structured data (JSON-LD) — helps search engines associate this
 // site with the actual person, a step toward richer search results
@@ -70,9 +79,11 @@ const personSchema = about
          not just on a fresh visit. -->
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
+    <link rel="canonical" href={canonicalUrl} />
     <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />

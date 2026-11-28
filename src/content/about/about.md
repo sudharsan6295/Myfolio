@@ -17,21 +17,11 @@ currentlyUrl: "https://www.scaler.com/online-pgp-in-business-and-ai/"
 highlights:
   - "Own scope, budget and risk across enterprise programs totaling roughly ₹14.5 crore (≈ €1.3M) to date, including a single program at ₹5.9 crore"
   - "Architecting TECHNIA's on-premise-to-cloud transition framework for 3DExperience/Enovia, from the ground up — outside my assigned project scope"
-  - "Drove measurable efficiency and delivery gains on two enterprise programs by planning ahead and reusing proven upgrade patterns from prior engagements — saving roughly a month of engineering effort on each"
   - "Built a migration tool on the TECHNIA Integration Framework that cut a 10,000+ object migration from three months to two, plus verification scripts that removed most of the manual checking around it"
   - "Automated user creation and data imports — a recurring block of manual setup gone from every engagement, and delivery timelines pulled in as a result"
   - "Built Query Assist — a retrieval-grounded assistant that answers MQL questions from a curated corpus and cites the exact source it used, rather than guessing"
   - "Built the Field-Brief Intelligence Dashboard — an on-demand Opportunity Explorer and AI brief on any tracked account: overview, recent developments and talking points, each pulled from live search with a citation attached rather than generated from memory"
-  - "Senior mentor to 8 team members, guiding technical and functional growth alongside every programme I lead"
-stats:
-  - value: "10 yrs"
-    label: "in enterprise PLM"
-  - value: "7"
-    label: "enterprise programmes delivered"
-  - value: "Senior"
-    label: "team mentor"
-  - value: "Certified"
-    label: "PSM & Google PM"
+  - "Senior mentor to 8 team members, guiding technical and functional growth alongside every program I lead"
 focusAreas:
   - "Technical Program Management"
   - "PLM & Enterprise Solution Delivery"
@@ -83,7 +73,7 @@ experience:
       - "Drove measurable efficiency and delivery gains on two enterprise programs by planning ahead and reusing proven upgrade patterns from prior engagements — saving roughly a month of engineering effort on each."
       - "Proposed and architecting the company's on-premise-to-cloud transition framework for 3DExperience/Enovia — migration methodology, framework structure, and rollout roadmap, built from scratch."
       - "Owned 3DExperience upgrades end to end — the project plan and Statement of Work through implementation, testing and documentation."
-      - "Built migration tooling on the TECHNIA Integration Framework (TIF), verification scripts that took most of the manual checking out of data imports."
+      - "Built migration tooling on the TECHNIA Integration Framework (TIF), plus verification scripts that took most of the manual checking out of data imports."
     skills:
       - "Program & Project Management"
       - "Product Ownership"
@@ -118,8 +108,8 @@ experience:
     end: "Jul 2019"
     location: "India"
     bullets:
-      - "Delivered upgrade and customisation work on Enovia 3DExperience for global pharmaceutical and rail-transport clients — requirement analysis, estimation, Java-based customisation, and testing."
-      - "Merged heavily customised functionality through a major platform upgrade, then cleared the performance blockers and long-standing defects it surfaced."
+      - "Delivered upgrade and customization work on Enovia 3DExperience for global pharmaceutical and rail-transport clients — requirement analysis, estimation, Java-based customization, and testing."
+      - "Merged heavily customized functionality through a major platform upgrade, then cleared the performance blockers and long-standing defects it surfaced."
     skills:
       - "3DExperience / Enovia"
       - "Java"
@@ -133,7 +123,7 @@ experience:
 Ten years across solution delivery, project, and product management — a decade spent shaping how enterprise PLM programs actually get shipped, and increasingly, how AI fits into that picture. I design the solutions, shape what gets built next, plan the delivery, and lead the teams that ship enterprise programs for global manufacturing and life sciences clients.
 
 Day to day, that's solution design, upgrades, migrations and support
-programmes on 3DEXPERIENCE and ENOVIA — sizing the risks, planning the
+programs on 3DEXPERIENCE and ENOVIA — sizing the risks, planning the
 cutover, running the sprints, managing resources and budgets, mentoring
 the team, and standing in front of the sponsor when something moves.
 Mostly for medical device, life sciences and industrial manufacturers,
@@ -150,7 +140,7 @@ by function, even where PLM has been the domain: the job has always been
 owning scope, budget, risk and people across a program, with the platform
 as the substrate, not the ceiling.
 
-I'm currently pursuing a PGP in AI & Business with Scaler, and building
+I'm currently pursuing a PGP in Business & AI with Scaler, and building
 toward AI product management — the kind of role that translates between
 what's technically possible and what a business actually needs, or leads
 that translation from the top. The Workbench is where that turns into

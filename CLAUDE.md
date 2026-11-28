@@ -150,6 +150,15 @@ in `src/styles/global.css`'s `@theme` block:
   detour through icon-only links (with and without a "Connect" label)
   that was explicitly reverted per direct request alongside the nav
   change above.
+- **A "futuristic" header/footer redesign was built and reverted
+  (Nov 2026).** Asked for "futuristic design and icons", it added HUD
+  corner-bracket active/hover states, line icons on the nav links,
+  ruler ticks on the header edge, and a footer status bar (pulsing
+  "Actively shipping" dot, live IST clock, icon buttons for Email/
+  LinkedIn/GitHub/RSS/back-to-top). The user rejected it outright
+  ("dont want header and footer changes") and all four files were
+  restored from git. The header and footer above are the current,
+  wanted shape — don't propose that console treatment again.
 - **Nav has two structurally separate layouts, not one responsive
   one** — `hidden sm:flex` (desktop: inline links + Connect icons +
   theme toggle) and `flex sm:hidden` (mobile: just a theme toggle +
